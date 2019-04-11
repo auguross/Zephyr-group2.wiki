@@ -3,8 +3,8 @@
 
 **Use Case Stubs**
 
-`
-//Disable/Enable Appliances
+
+`//Disable/Enable Appliances
 
 //Input: data could be an input, depending on how we want to 
 //implement the function
