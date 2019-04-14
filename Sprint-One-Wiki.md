@@ -1,5 +1,6 @@
 **Sprint One Design Docs**
 
+[Functional Requirements Doc](https://docs.google.com/document/d/1IR7RnU6FmIgIWQ0ZCarLKbOvv6x55H-vu3L8cTqH0FA/edit?usp=sharing)
 
 **Use Case Stubs**
 
