@@ -83,3 +83,4 @@ We will be using 3 Quark D2000 Microcontrollers from Intel in order to run our s
 # DB Creation Update
 (need to tweak with ERD)
 # Unit Tests to be Created
+`testVerifyUser() //input: a user id who is in the database, expected output: 'true'`
