@@ -38,7 +38,7 @@ We will be using 3 Quark D2000 Microcontrollers from Intel in order to run our s
 * Information should be presented in a meaningful and visually appealing way
 
 # Revised ERD
-(need to add device info at least)
+![ERD Diagram](https://github.com/computationalmystic/Zephyr-group2/blob/master/Sprint2/DB/updatedERD.png?raw=true)
 # System Necessities
 
 ## Disable/Enable Appliances
