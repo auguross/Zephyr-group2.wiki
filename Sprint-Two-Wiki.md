@@ -77,11 +77,12 @@ We will be using 3 Quark D2000 Microcontrollers from Intel in order to run our s
 * Reasoning:  viewSystem() will serve as the main function/entry point to this use case.  viewSystem() will call verifyUser() to make sure the user is allowed to view the system.  If viewSystem() returns successfully, getInformation() is then called to connect to the house database and retrieve all the data.  viewSystem() is then terminated.
 
 # Software Component Interaction
-(may not need to change anything)
+[How Software Components Interact (I know this isn't in MD but for some reason the image I was trying to insert was acting odd)](https://docs.google.com/document/d/1EL49j3wXngtlJh-4Db6v3GyXLfREyJGsnSf9UItA-v0/edit)
 # Visual of User Interaction Components
 (Insert picture of boards/devices working)
 # DB Creation Update
-(need to tweak with ERD)
+See sprint2 folder in code
+
 # Unit Tests to be Created
 `testVerifyUser() //input: a user id who is in the database and one that's not, expected output: 'true' and 'false'
 
