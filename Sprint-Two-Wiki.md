@@ -2,6 +2,7 @@
 ## Boards to Use
 We will be using 3 Quark D2000 Microcontrollers from Intel in order to run our software, running through a Leshan server.  
 
+## [Deployment Info/How To](https://github.com/computationalmystic/Zephyr-group2/wiki/Sprint-2-Deployment)
 ## Languages
 * html
 * javascript
